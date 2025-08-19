@@ -124,7 +124,7 @@ Structured data (JSON‑LD) added for organization, breadcrumbs (selected pages)
 
 ## License
 
-Proprietary (default). Add an OSS license here if/when the project will be open-sourced.
+MIT © 2025 underctrl – see `LICENSE` for details.
 
 ## Status
 
