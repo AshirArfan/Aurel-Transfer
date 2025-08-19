@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-black: #000000;
+  --brand-charcoal: #1a1a1a;
+  --brand-gray: #2a2a2a;
+  --electric-blue: #0080ff;
+  --cyan-blue: #00bfff;
+  --deep-blue: #0066cc;
+  --white: #ffffff;
+  --light-gray: #cccccc;
+  --medium-gray: #666666;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 8rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: #000;
+    color: #fff;
+    -webkit-font-smoothing: antialiased;
+    font-family: Inter, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .hero-title {
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    font-size: clamp(3.5rem, 8vw, 6rem);
+    background: linear-gradient(135deg, #ffffff 0%, #0080ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .btn-primary {
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #0080ff, #00bfff);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.3s;
+  }
+  .btn-primary:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(0, 128, 255, 0.4);
+  }
+  .btn-secondary {
+    padding: 1rem 2rem;
+    background: transparent;
+    border: 2px solid #0080ff;
+    color: #0080ff;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.3s;
+  }
+  .btn-secondary:hover {
+    background: #0080ff;
+    color: #fff;
+  }
+  .btn-ghost {
+    padding: 0.75rem 1.5rem;
+    background: rgba(42, 42, 42, 0.6);
+    color: #fff;
+    border: 1px solid #666;
+    border-radius: 0.5rem;
+    transition: border-color 0.3s;
+  }
+  .btn-ghost:hover {
+    border-color: #0080ff;
+  }
+  /* utility-like classes will rely on Tailwind utilities directly in markup */
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
